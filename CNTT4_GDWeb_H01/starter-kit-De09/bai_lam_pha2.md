@@ -1,10 +1,10 @@
 # BÀI LÀM PHA 2 – HACKATHON 01
 
 - **Mã đề:** 09
-- **Họ tên:**
-- **Lớp:**
+- **Họ tên:** Phí Anh Minh
+- **Lớp:** CNTT4
 - **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** ChatGPT
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
 ## 4.7. Responsive mobile-first
