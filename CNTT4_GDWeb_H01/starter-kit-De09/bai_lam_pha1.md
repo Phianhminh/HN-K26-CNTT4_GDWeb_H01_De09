@@ -1,8 +1,8 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 09
-- **Họ tên:**
-- **Lớp:**
+- **Họ tên:** Phí Anh Minh
+- **Lớp:** CNTT4
 - **Link repository:**
 - **Hệ điều hành (Windows/macOS):**
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
